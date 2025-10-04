@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Simple Node App</title>
+  <!-- Note: stylesheet is on a separate branch 'design' -->
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Simple Node App</h1>
+    <p>This index.html is committed to the <strong>main</strong> branch.</p>
+  </header>
+
+  <main>
+    <p>Use this file for your report screenshot and testing.</p>
+    <button id="testBtn">Click me</button>
+  </main>
+
+  <script>
+    document.getElementById('testBtn').addEventListener('click', () => {
+      alert('Hello from the main branch index.html!');
+    });
+  </script>
+</body>
+</html>

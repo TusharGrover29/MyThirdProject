@@ -1,25 +1,46 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>My Simple Node App</title>
-  <!-- Note: stylesheet is on a separate branch 'design' -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Node.js App</title>
+  <link rel="stylesheet" href="design/style.css">
 </head>
 <body>
   <header>
-    <h1>Welcome to My Simple Node App</h1>
-    <p>This index.html is committed to the <strong>main</strong> branch.</p>
+    <h1>🚀 Welcome to My Node.js Project</h1>
+    <p>This project demonstrates version control with <strong>Git & GitHub</strong>.</p>
   </header>
 
   <main>
-    <p>Use this file for your report screenshot and testing.</p>
-    <button id="testBtn">Click me</button>
+    <section class="intro">
+      <h2>About This Project</h2>
+      <p>
+        This is a simple web-based project created using <b>HTML</b> and <b>CSS</b>.  
+        It shows how to use <code>branches</code>, <code>commits</code>, and <code>merging</code> in Git.
+      </p>
+    </section>
+
+    <section class="features">
+      <h2>Project Features 🌟</h2>
+      <ul>
+        <li>Beautiful HTML + CSS layout</li>
+        <li>Proper Git version control workflow</li>
+        <li>Remote hosting with GitHub</li>
+        <li>Easy branching and merging</li>
+      </ul>
+    </section>
+
+    <button id="btn">Click Me 🚀</button>
   </main>
 
+  <footer>
+    <p>Made with ❤️ using HTML, CSS & Git | 2025</p>
+  </footer>
+
   <script>
-    document.getElementById('testBtn').addEventListener('click', () => {
-      alert('Hello from the main branch index.html!');
+    document.getElementById('btn').addEventListener('click', () => {
+      alert('Hello from My Node.js Project!');
     });
   </script>
 </body>
